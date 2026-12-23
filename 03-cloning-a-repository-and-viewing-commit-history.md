@@ -93,5 +93,4 @@ git log --graph     	Displays commit history in graphical form.
 git log --stat	            Displays commit history with file change statistics.
 git log --oneline --graph	Displays a compact graphical commit history.
 
-![alt text](image.png)
 ![alt text](<image copy.png>)
