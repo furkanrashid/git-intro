@@ -69,3 +69,5 @@ git push origin main
 Your .gitignore file will also be uploaded to GitHub so that the same ignore rules apply to other developers working with the repository.
 
 
+![alt text](image-9.png)
+![alt text](image-10.png)
