@@ -56,3 +56,6 @@ Warning
  Hard reset can permanently discard changes. Check your work before executing it.
 3. Resetting to a Specific Commit
 Instead of using HEAD~1, you can use a specific commit ID.
+
+
+![alt text](image-11.png)
